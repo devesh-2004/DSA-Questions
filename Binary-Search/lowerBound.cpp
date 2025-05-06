@@ -12,7 +12,7 @@
 //     }
 // }
 
-// now we do this question by binary search method ok 
+// By binary search method
 #include <iostream>
 using namespace std;
 int main(){
